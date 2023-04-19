@@ -23,8 +23,6 @@
 * Name is updated
 
 ## Delete
-* When viewing the list of projects, click the ellipses button and select 'Delete Project'
-* Press confirm in the resulting confirmation modal
 `As a logged in user, I should be able to delete one of my projects`
 * When viewing the list of projects, click the ellipses button and select 'Delete Project'
 * Press confirm in the resulting confirmation modal
