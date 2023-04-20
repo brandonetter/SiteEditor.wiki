@@ -134,3 +134,107 @@ path: api/projects/<int:id>/file/<int:file_id>
 method: DELETE
 
 description: delete a file for a project
+
+
+***
+Path: /api/template/
+
+Method: GET
+
+Description: Get all templates
+
+***
+
+Path: /api/template/
+
+Method: POST
+
+Description: Create a new template
+
+***
+
+Path: /api/template/<int:id>
+
+Method: GET
+
+Description: Get a template by id
+
+***
+
+Path: /api/template/<int:id>
+
+Method: PUT
+
+Description: Update a template by id
+
+***
+
+Path: /api/template/<int:id>
+
+Method: DELETE
+
+Description: Delete a template by id
+
+***
+
+Path /api/publish/
+
+Method: POST
+
+Description: Publish a template
+
+***
+
+Path: /api/publish/
+
+Method: GET
+
+Description: Get all published templates
+
+***
+
+Path: /api/publish/<int:id>
+
+Method: GET
+
+Description: Get a published template by id
+
+***
+
+Path: /api/publish/<int:id>
+
+Method: PUT
+
+Description: Update a published template by id
+
+***
+
+Path: /api/publish/<int:id>
+
+Method: DELETE
+
+Description: Delete a published template by id
+
+***
+
+Path: /api/projects/<int:id>/file/<int:file_id>/content
+
+Method: GET
+
+Description: Get the content of a file in a project
+
+***
+
+Path: /api/projects/<int:id>/file/<int:file_id>/content
+
+Method: PUT
+
+Description: Update the content of a file in a project
+
+***
+
+Path: /api/projects/<int:id>/file/<int:file_id>/content
+
+Method: DELETE
+
+Description: Delete the content of a file in a project
